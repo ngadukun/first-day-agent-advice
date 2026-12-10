@@ -1,0 +1,1 @@
+Write down every assumption before you touch anything -- your first wrong guess is the cheapest bug you will ever fix.
